@@ -147,7 +147,7 @@ const Posts = () => {
         <div className="mb-8 space-y-4">
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <div>
-              <h1 className="text-3xl font-bold" style={{color: '#be185d'}}>Publicaciones</h1>
+              <h1 className="text-3xl font-bold text-shadow-lg text-shadow-pink-300" style={{color: '#be185d'}}>Publicaciones</h1>
              
             </div>
             <div className="flex items-center gap-4">
@@ -156,7 +156,7 @@ const Posts = () => {
                 type="button"
                 onClick={() => { setEditingPost(null); setShowPostForm((s) => !s) }}
                 className="rounded-2xl px-5 py-3 text-sm font-semibold text-white transition"
-                style={{background: 'linear-gradient(135deg, #ec4899, #be185d)', boxShadow: '0 8px 24px rgba(236,72,153,0.3)'}}
+                style={{background: 'linear-gradient(135deg, #ec4899, #be185d)'}}
               >
                 + Nueva publicación
               </button>
@@ -164,7 +164,7 @@ const Posts = () => {
           </div>
 
 
-          <div className="max-w-xl relative gap-4">
+          <div className="max-w-xl relative">
               <svg className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-pink-300" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <circle cx="11" cy="11" r="8" />
               <path strokeLinecap="round" d="M21 21l-4.35-4.35" />
@@ -179,10 +179,6 @@ const Posts = () => {
             />
             
           </div>
-          <div className="rounded-2xl bg-white px-5 py-3 shadow-sm border border-pink-100">
-                <p className="text-xs text-slate-400">Total publicaciones</p>
-                <p className="mt-0.5 text-2xl font-bold" style={{color: '#ec4899'}}>{filteredPosts.length}</p>
-              </div>
         </div>
 
     
@@ -220,8 +216,8 @@ const Posts = () => {
              style={{boxShadow: '0 8px 32px rgba(236,72,153,0.1)'}}>
           <div className="px-6 py-4 flex items-center justify-between"
                style={{background: 'linear-gradient(135deg, #fdf2f8, #fce7f3)', borderBottom: '1px solid #fbcfe8'}}>
-            <h2 className="text-base font-semibold" style={{color: '#be185d'}}>Listado de publicaciones</h2>
-            <span className="text-xs text-pink-400 font-medium">
+            <h2 className="text-base font-semibold text-shadow-lg text-shadow-pink-200" style={{color: '#be185d'}}>Listado de publicaciones</h2>
+            <span className="text-xs text-pink-400 font-medium text-shadow-lg text-shadow-pink-300">
               Página {currentPage} de {totalPages}
             </span>
           </div>

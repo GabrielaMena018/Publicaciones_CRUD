@@ -6,7 +6,7 @@ const Nav = () => {
       <div className="container mx-auto px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-2">
          
-          <span className="text-white font-bold text-lg">Pinky Social</span>
+          <span className="font-bold text-lg text-white">Pinky Social</span>
         </div>
 
         <ul className="flex items-center gap-1">
